@@ -1,0 +1,1 @@
+[http://globalsolaratlas.info/downloads/world](http://globalsolaratlas.info/downloads/world)
