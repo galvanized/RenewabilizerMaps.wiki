@@ -1,6 +1,6 @@
 ## Solar Potential
 * PV [http://globalsolaratlas.info/downloads/world](http://globalsolaratlas.info/downloads/world)
-* Thermal
+* Thermal US Only https://catalog.data.gov/dataset/national-solar-radiation-data-base
 
 ## Wind Potential
 * Continental US Only https://catalog.data.gov/dataset/nrel-gis-data-continental-united-states-low-resolution-wind-resource
