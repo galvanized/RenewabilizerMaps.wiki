@@ -7,3 +7,5 @@
 * 5m
 * 10m
 
+## Geothermal Potential
+* https://catalog.data.gov/dataset/nrel-geothermal-gis-data-c679f
