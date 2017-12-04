@@ -15,5 +15,3 @@
 
 # Multiple Sources
 * https://www.nrel.gov/gis/data.html
-
-https://github.com/smeijer/L.GeoSearch
